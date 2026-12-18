@@ -6,7 +6,6 @@ class Solution {
         {
             return -1;
         }
-
         Collections.sort(arr);
 
         return arr.get(arr.size() - 3);
